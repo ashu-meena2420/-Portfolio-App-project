@@ -1,6 +1,6 @@
 # 📱 Personal Portfolio Android App
 
-## This Personal Portfolio is an Android app I built during my internship at CODTECH as a project this is not my personal portpolio all data is for example.
+## This Personal Portfolio is an Android app I built during my internship at CODTECH as a project; this is not my personal portfolio; all data is for example.
 
 ## 📌 Intern Project Details
 * **INTERN ID:** CITS2358
